@@ -4,8 +4,8 @@ meta:
   engineVersion: 275.2.8
   forkId: ""
   forkVersion: ""
-  time: 12/19/2026 00:55:02
-  entityCount: 42355
+  time: 12/22/2026 02:31:30
+  entityCount: 42356
 maps:
 - 18185
 grids:
@@ -22089,6 +22089,18 @@ entities:
       rot: 1.5707963267948966 rad
       pos: 103.5,73.5
       parent: 2
+- proto: AirlockSurgeryGlassLocked
+  entities:
+  - uid: 34861
+    components:
+    - type: Transform
+      pos: -21.5,0.5
+      parent: 2
+  - uid: 34862
+    components:
+    - type: Transform
+      pos: -15.5,0.5
+      parent: 2
 - proto: AirlockTheatreLocked
   entities:
   - uid: 22774
@@ -34739,12 +34751,6 @@ entities:
       parent: 2
 - proto: BenchSofaCorpLeftDV
   entities:
-  - uid: 28
-    components:
-    - type: Transform
-      rot: 1.5707963267948966 rad
-      pos: -3.5,-1.5
-      parent: 2
   - uid: 1128
     components:
     - type: Transform
@@ -34826,6 +34832,12 @@ entities:
     components:
     - type: Transform
       pos: -10.5,71.5
+      parent: 2
+  - uid: 11315
+    components:
+    - type: Transform
+      rot: 1.5707963267948966 rad
+      pos: -3.5,-2.5
       parent: 2
   - uid: 35954
     components:
@@ -35097,14 +35109,14 @@ entities:
       rot: -1.5707963267948966 rad
       pos: 6.5,0.5
       parent: 2
-  - uid: 41599
+- proto: BenchSofaCorpMiddle
+  entities:
+  - uid: 28
     components:
     - type: Transform
       rot: 1.5707963267948966 rad
-      pos: -3.5,-2.5
+      pos: -3.5,-1.5
       parent: 2
-- proto: BenchSofaCorpMiddle
-  entities:
   - uid: 574
     components:
     - type: Transform
@@ -35310,12 +35322,6 @@ entities:
     components:
     - type: Transform
       pos: -43.5,-32.5
-      parent: 2
-  - uid: 11315
-    components:
-    - type: Transform
-      rot: 1.5707963267948966 rad
-      pos: -3.5,-1.5
       parent: 2
   - uid: 11835
     components:
@@ -186099,7 +186105,7 @@ entities:
       pos: 21.5,15.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -68324.77
+      secondsUntilStateChange: -68450.84
       state: Closing
   - uid: 1492
     components:
@@ -186453,7 +186459,7 @@ entities:
       pos: 21.5,16.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -68323.41
+      secondsUntilStateChange: -68449.48
       state: Closing
   - uid: 28352
     components:
