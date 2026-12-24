@@ -112,40 +112,40 @@ entities:
         version: 2
         nodes:
         - node:
-            color: '#386596FF'
-            id: BrickTileWhiteCornerNe
+            color: '#B02E26FF'
+            id: BrickTileSteelCornerNe
           decals:
             0: 7,11
         - node:
-            color: '#386596FF'
-            id: BrickTileWhiteCornerNw
+            color: '#B02E26FF'
+            id: BrickTileSteelCornerNw
           decals:
             1: -1,11
         - node:
-            color: '#386596FF'
-            id: BrickTileWhiteCornerSe
+            color: '#B02E26FF'
+            id: BrickTileSteelCornerSe
           decals:
             2: 7,7
             3: 1,7
         - node:
-            color: '#386596FF'
-            id: BrickTileWhiteCornerSw
+            color: '#B02E26FF'
+            id: BrickTileSteelCornerSw
           decals:
             4: -1,7
             5: 5,7
         - node:
-            color: '#386596FF'
-            id: BrickTileWhiteInnerSe
+            color: '#B02E26FF'
+            id: BrickTileSteelInnerSe
           decals:
             28: 1,10
         - node:
-            color: '#386596FF'
-            id: BrickTileWhiteInnerSw
+            color: '#B02E26FF'
+            id: BrickTileSteelInnerSw
           decals:
             29: 5,10
         - node:
-            color: '#386596FF'
-            id: BrickTileWhiteLineE
+            color: '#B02E26FF'
+            id: BrickTileSteelLineE
           decals:
             13: 7,10
             14: 7,9
@@ -153,8 +153,8 @@ entities:
             16: 1,8
             17: 1,9
         - node:
-            color: '#386596FF'
-            id: BrickTileWhiteLineN
+            color: '#B02E26FF'
+            id: BrickTileSteelLineN
           decals:
             6: 0,11
             7: 1,11
@@ -175,8 +175,8 @@ entities:
             39: 8,5
             40: -2,5
         - node:
-            color: '#386596FF'
-            id: BrickTileWhiteLineS
+            color: '#B02E26FF'
+            id: BrickTileSteelLineS
           decals:
             23: 0,7
             24: 6,7
@@ -184,8 +184,8 @@ entities:
             26: 3,10
             27: 4,10
         - node:
-            color: '#386596FF'
-            id: BrickTileWhiteLineW
+            color: '#B02E26FF'
+            id: BrickTileSteelLineW
           decals:
             18: -1,10
             19: -1,9
@@ -489,8 +489,8 @@ entities:
             340: -7.1689873,-0.48520803
             341: -8.509342,0.071397305
         - node:
-            color: '#386596FF'
-            id: DeliveryGreyscale
+            color: '#B02E26FF'
+            id: Delivery
           decals:
             79: 2,11
             80: 3,11
@@ -905,8 +905,8 @@ entities:
             229: 2,-38
             233: 3,-40
         - node:
-            color: '#386596FF'
-            id: WarnEndGreyscaleE
+            color: '#B02E26FF'
+            id: WarnEndE
           decals:
             83: 4,9
         - node:
@@ -920,8 +920,8 @@ entities:
           decals:
             232: 3,-41
         - node:
-            color: '#386596FF'
-            id: WarnEndGreyscaleW
+            color: '#B02E26FF'
+            id: WarnEndW
           decals:
             82: 2,9
         - node:
@@ -941,8 +941,8 @@ entities:
             255: 4,-37
             256: 4,-39
         - node:
-            color: '#386596FF'
-            id: WarnLineGreyscaleS
+            color: '#B02E26FF'
+            id: WarnLineN
           decals:
             84: 3,9
         - node:
@@ -968,8 +968,8 @@ entities:
             249: 1,-33
             250: -1,-30
         - node:
-            color: '#386596FF'
-            id: WarnLineGreyscaleN
+            color: '#B02E26FF'
+            id: WarnLineW
           decals:
             85: 3,9
         - node:
