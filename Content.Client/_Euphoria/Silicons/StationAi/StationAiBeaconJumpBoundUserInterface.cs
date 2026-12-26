@@ -8,8 +8,6 @@ namespace Content.Client._Euphoria.Silicons.StationAi;
 [UsedImplicitly]
 public sealed class StationAiBeaconJumpBoundUserInterface(EntityUid owner, Enum uiKey) : BoundUserInterface(owner, uiKey)
 {
-    [Dependency] private readonly IEntityNetworkManager _net = default!;
-
     private EntityQuery<TransformComponent> _xformQuery;
     private EntityQuery<NavMapComponent> _navMapQuery;
 
@@ -30,7 +28,7 @@ public sealed class StationAiBeaconJumpBoundUserInterface(EntityUid owner, Enum 
     private void UpdateTargets()
     {
         // Ensure StationAI is on a grid which has a nav map. This check's the AI entity's grid, not the eye's grid.
-        if (!_xformQuery.TryGetComponent(owner, out var xform) || !xform.GridUid.HasValue)
+        if (!_xformQuery.TryGetComponent(Owner, out var xform) || !xform.GridUid.HasValue)
             return;
         if (!_navMapQuery.TryGetComponent(xform.GridUid, out var navMap))
             return;
