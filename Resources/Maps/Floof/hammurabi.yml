@@ -4,8 +4,8 @@ meta:
   engineVersion: 275.2.8
   forkId: ""
   forkVersion: ""
-  time: 12/27/2026 03:07:19
-  entityCount: 43401
+  time: 12/27/2026 07:24:27
+  entityCount: 43402
 maps:
 - 1
 grids:
@@ -86906,12 +86906,6 @@ entities:
       rot: 3.141592653589793 rad
       pos: -0.3645833,-23.317299
       parent: 2
-  - uid: 12954
-    components:
-    - type: Transform
-      rot: 3.141592653589793 rad
-      pos: 13.646861,-21.428116
-      parent: 2
   - uid: 12955
     components:
     - type: Transform
@@ -108417,6 +108411,13 @@ entities:
     components:
     - type: Transform
       pos: -54.5,15.5
+      parent: 2
+- proto: FaxMachineWarden
+  entities:
+  - uid: 12954
+    components:
+    - type: Transform
+      pos: 13.5,-21.5
       parent: 2
 - proto: FenceMetalCorner
   entities:
@@ -205292,7 +205293,11 @@ entities:
       pos: 15.240699,-22.171131
       parent: 2
     - type: Paper
-      content: "To: Warden\n\nMessage: As Hammurabi Station is a designated prison facility, all ore is to be diverted to prison workshop for processing. Materials produced by the prisoners will be sent back to Logistics for distribution throughout the station as needed.\n\nPlease coordinate with the Logistics Officer to ensure the production chain is maintained efficiently.  \n\nFrom: Centcom Central Logistics "
+      stampState: paper_stamp-centcom
+      stampedBy:
+      - stampedColor: '#006600FF'
+        stampedName: stamp-component-stamped-name-centcom
+      content: "Warden,\n\nAs Hammurabi Station is a designated prison facility, all ore is to be diverted to prison workshop for processing. Materials produced by the prisoners will be sent back to Logistics for distribution throughout the station as needed.\n\nPlease coordinate with the Logistics Officer to ensure the production chain is maintained efficiently.  \n\n\nFrom: Central Command Logistics "
   - uid: 30070
     components:
     - type: Transform
@@ -205440,14 +205445,9 @@ entities:
         A few notes:
 
 
-        1. As Hammurabi Station is a designated prison facility, all ore is to be diverted to prison workshop for processing. Materials produced by the prisoners will be sent back to Logistics for distribution throughout the station as needed.
+        As Hammurabi Station is a designated prison facility, all ore is to be diverted to prison workshop for processing. Materials produced by the prisoners will be sent back to Logistics for distribution throughout the station as needed.
 
         Please coordinate with the warden and logistics officer to ensure the production chain is maintained efficiently.
-
-
-        2. The prison is on its own power grid and thus, the AME NE of the prison needs to be fueled.
-
-        Please make certain the engineering team is aware of this.
 
 
         Regards,
@@ -205459,6 +205459,31 @@ entities:
       rot: 1.5707963267948966 rad
       pos: -82.612946,-6.08163
       parent: 2
+  - uid: 43402
+    components:
+    - type: Transform
+      pos: 15.420697,-22.381208
+      parent: 2
+    - type: Paper
+      stampState: paper_stamp-centcom
+      stampedBy:
+      - stampedColor: '#006600FF'
+        stampedName: stamp-component-stamped-name-centcom
+      content: >-
+        Warden,
+
+
+        The prison facility has its own dedicated power supply, including a power bank fed by main station power as well as a backup anti-matter engine (AME) for use when main power fails.
+
+
+        The power supply is located to the north of the prison facility, and is accecible to both Security and Engineering personnel. Please coordinate with engineering to ensure continuity of power to the prison facility.
+
+
+        To operate the AME, ensure that an EzyJoule® VeriSafe Antimatter Fuel Jar™ is inserted into the receptacle, then press the "Toggle Injection" switch. For safety, fuel injection must be toggled off in order to swap out the Fuel Jar. Do not touch any of the other controls without direct instruction from engineering personnel, and leave all modifications and repairs to the engineering department where required.
+
+
+
+        From: Central Command Engineering
 - proto: PaperBin20
   entities:
   - uid: 16036
