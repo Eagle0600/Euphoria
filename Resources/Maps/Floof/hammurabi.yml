@@ -28440,30 +28440,6 @@ entities:
       parent: 2
 - proto: BenchParkLeftDV
   entities:
-  - uid: 1635
-    components:
-    - type: Transform
-      rot: 3.141592653589793 rad
-      pos: -47.5,-15.5
-      parent: 2
-  - uid: 1636
-    components:
-    - type: Transform
-      rot: 3.141592653589793 rad
-      pos: -44.5,-15.5
-      parent: 2
-  - uid: 1637
-    components:
-    - type: Transform
-      pos: -43.5,-10.5
-      parent: 2
-  - uid: 1638
-    components:
-    - type: Transform
-      pos: -46.5,-10.5
-      parent: 2
-- proto: BenchParkRightDV
-  entities:
   - uid: 1639
     components:
     - type: Transform
@@ -28485,6 +28461,30 @@ entities:
     components:
     - type: Transform
       pos: -44.5,-10.5
+      parent: 2
+- proto: BenchParkRightDV
+  entities:
+  - uid: 1635
+    components:
+    - type: Transform
+      rot: 3.141592653589793 rad
+      pos: -47.5,-15.5
+      parent: 2
+  - uid: 1636
+    components:
+    - type: Transform
+      rot: 3.141592653589793 rad
+      pos: -44.5,-15.5
+      parent: 2
+  - uid: 1637
+    components:
+    - type: Transform
+      pos: -43.5,-10.5
+      parent: 2
+  - uid: 1638
+    components:
+    - type: Transform
+      pos: -46.5,-10.5
       parent: 2
 - proto: BenchPewLeft
   entities:
