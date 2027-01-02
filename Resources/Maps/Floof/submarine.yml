@@ -1,10 +1,10 @@
 meta:
   format: 7
   category: Map
-  engineVersion: 275.2.8
+  engineVersion: 275.2.15
   forkId: ""
   forkVersion: ""
-  time: 12/24/2026 21:43:46
+  time: 01/02/2027 07:05:03
   entityCount: 42381
 maps:
 - 18185
@@ -25409,50 +25409,6 @@ entities:
     - type: Transform
       pos: -13.320732,-32.419666
       parent: 2
-- proto: ArrivalsShuttleTimer
-  entities:
-  - uid: 4255
-    components:
-    - type: Transform
-      pos: -3.5,-30.5
-      parent: 2
-    - type: Fixtures
-      fixtures: {}
-  - uid: 34759
-    components:
-    - type: Transform
-      pos: 6.5,-30.5
-      parent: 2
-    - type: Fixtures
-      fixtures: {}
-  - uid: 39735
-    components:
-    - type: Transform
-      pos: -4.5,-57.5
-      parent: 2
-    - type: Fixtures
-      fixtures: {}
-  - uid: 39742
-    components:
-    - type: Transform
-      pos: -4.5,-64.5
-      parent: 2
-    - type: Fixtures
-      fixtures: {}
-  - uid: 39743
-    components:
-    - type: Transform
-      pos: 7.5,-57.5
-      parent: 2
-    - type: Fixtures
-      fixtures: {}
-  - uid: 39744
-    components:
-    - type: Transform
-      pos: 7.5,-64.5
-      parent: 2
-    - type: Fixtures
-      fixtures: {}
 - proto: ArtifactFragment1
   entities:
   - uid: 36098
@@ -213948,6 +213904,41 @@ entities:
     - type: Transform
       pos: 72.5,83.5
       parent: 2
+  - uid: 34897
+    components:
+    - type: Transform
+      pos: -65.5,64.5
+      parent: 2
+  - uid: 34898
+    components:
+    - type: Transform
+      pos: -65.5,65.5
+      parent: 2
+  - uid: 34899
+    components:
+    - type: Transform
+      pos: -65.5,63.5
+      parent: 2
+  - uid: 34900
+    components:
+    - type: Transform
+      pos: -65.5,62.5
+      parent: 2
+  - uid: 34901
+    components:
+    - type: Transform
+      pos: -65.5,61.5
+      parent: 2
+  - uid: 34902
+    components:
+    - type: Transform
+      pos: -65.5,60.5
+      parent: 2
+  - uid: 34903
+    components:
+    - type: Transform
+      pos: -65.5,59.5
+      parent: 2
   - uid: 35915
     components:
     - type: Transform
@@ -217638,41 +217629,6 @@ entities:
     - type: Transform
       pos: 7.5,-67.5
       parent: 2
-  - uid: 39450
-    components:
-    - type: Transform
-      pos: -65.5,64.5
-      parent: 2
-  - uid: 39451
-    components:
-    - type: Transform
-      pos: -65.5,65.5
-      parent: 2
-  - uid: 39560
-    components:
-    - type: Transform
-      pos: -65.5,63.5
-      parent: 2
-  - uid: 39561
-    components:
-    - type: Transform
-      pos: -65.5,62.5
-      parent: 2
-  - uid: 39562
-    components:
-    - type: Transform
-      pos: -65.5,61.5
-      parent: 2
-  - uid: 39563
-    components:
-    - type: Transform
-      pos: -65.5,60.5
-      parent: 2
-  - uid: 39564
-    components:
-    - type: Transform
-      pos: -65.5,59.5
-      parent: 2
   - uid: 39658
     components:
     - type: Transform
@@ -218376,144 +218332,6 @@ entities:
       rot: 3.141592653589793 rad
       pos: 72.173744,63.180843
       parent: 2
-- proto: Screen
-  entities:
-  - uid: 1834
-    components:
-    - type: Transform
-      pos: -0.5,8.5
-      parent: 2
-    - type: Fixtures
-      fixtures: {}
-  - uid: 2755
-    components:
-    - type: Transform
-      pos: -6.5,56.5
-      parent: 2
-    - type: Fixtures
-      fixtures: {}
-  - uid: 9868
-    components:
-    - type: Transform
-      pos: -27.5,33.5
-      parent: 2
-    - type: Fixtures
-      fixtures: {}
-  - uid: 10261
-    components:
-    - type: Transform
-      pos: -87.5,10.5
-      parent: 2
-    - type: Fixtures
-      fixtures: {}
-  - uid: 12285
-    components:
-    - type: Transform
-      pos: -27.5,25.5
-      parent: 2
-    - type: Fixtures
-      fixtures: {}
-  - uid: 15391
-    components:
-    - type: Transform
-      pos: -39.5,-19.5
-      parent: 2
-    - type: Fixtures
-      fixtures: {}
-  - uid: 16657
-    components:
-    - type: Transform
-      pos: -3.5,72.5
-      parent: 2
-    - type: Fixtures
-      fixtures: {}
-  - uid: 21930
-    components:
-    - type: Transform
-      pos: -39.5,-30.5
-      parent: 2
-    - type: Fixtures
-      fixtures: {}
-  - uid: 25096
-    components:
-    - type: Transform
-      pos: 7.5,-49.5
-      parent: 2
-    - type: Fixtures
-      fixtures: {}
-  - uid: 25187
-    components:
-    - type: Transform
-      pos: -4.5,-49.5
-      parent: 2
-    - type: Fixtures
-      fixtures: {}
-  - uid: 25418
-    components:
-    - type: Transform
-      pos: 8.5,47.5
-      parent: 2
-    - type: Fixtures
-      fixtures: {}
-  - uid: 26879
-    components:
-    - type: Transform
-      pos: -0.5,24.5
-      parent: 2
-    - type: Fixtures
-      fixtures: {}
-  - uid: 36405
-    components:
-    - type: Transform
-      pos: -15.5,18.5
-      parent: 2
-    - type: Fixtures
-      fixtures: {}
-  - uid: 36939
-    components:
-    - type: Transform
-      pos: -15.5,51.5
-      parent: 2
-    - type: Fixtures
-      fixtures: {}
-  - uid: 41279
-    components:
-    - type: Transform
-      rot: 3.141592653589793 rad
-      pos: -1.5,79.5
-      parent: 2
-    - type: Fixtures
-      fixtures: {}
-  - uid: 41280
-    components:
-    - type: Transform
-      rot: 3.141592653589793 rad
-      pos: 4.5,79.5
-      parent: 2
-    - type: Fixtures
-      fixtures: {}
-  - uid: 41546
-    components:
-    - type: Transform
-      rot: 3.141592653589793 rad
-      pos: 6.5,63.5
-      parent: 2
-    - type: Fixtures
-      fixtures: {}
-  - uid: 41600
-    components:
-    - type: Transform
-      pos: -1.5,-11.5
-      parent: 2
-    - type: Fixtures
-      fixtures: {}
-  - uid: 41601
-    components:
-    - type: Transform
-      pos: -46.5,10.5
-      parent: 2
-    - type: Fixtures
-      fixtures: {}
 - proto: Screwdriver
   entities:
   - uid: 13391
@@ -228175,6 +227993,188 @@ entities:
     - type: Transform
       rot: 3.141592653589793 rad
       pos: 89.5,8.5
+      parent: 2
+    - type: Fixtures
+      fixtures: {}
+- proto: StatusDisplay
+  entities:
+  - uid: 1834
+    components:
+    - type: Transform
+      pos: -0.5,8.5
+      parent: 2
+    - type: Fixtures
+      fixtures: {}
+  - uid: 2755
+    components:
+    - type: Transform
+      pos: -6.5,56.5
+      parent: 2
+    - type: Fixtures
+      fixtures: {}
+  - uid: 9868
+    components:
+    - type: Transform
+      pos: -27.5,33.5
+      parent: 2
+    - type: Fixtures
+      fixtures: {}
+  - uid: 10261
+    components:
+    - type: Transform
+      pos: -87.5,10.5
+      parent: 2
+    - type: Fixtures
+      fixtures: {}
+  - uid: 12285
+    components:
+    - type: Transform
+      pos: -27.5,25.5
+      parent: 2
+    - type: Fixtures
+      fixtures: {}
+  - uid: 15391
+    components:
+    - type: Transform
+      pos: -39.5,-19.5
+      parent: 2
+    - type: Fixtures
+      fixtures: {}
+  - uid: 16657
+    components:
+    - type: Transform
+      pos: -3.5,72.5
+      parent: 2
+    - type: Fixtures
+      fixtures: {}
+  - uid: 21930
+    components:
+    - type: Transform
+      pos: -39.5,-30.5
+      parent: 2
+    - type: Fixtures
+      fixtures: {}
+  - uid: 25096
+    components:
+    - type: Transform
+      pos: 7.5,-49.5
+      parent: 2
+    - type: Fixtures
+      fixtures: {}
+  - uid: 25187
+    components:
+    - type: Transform
+      pos: -4.5,-49.5
+      parent: 2
+    - type: Fixtures
+      fixtures: {}
+  - uid: 25418
+    components:
+    - type: Transform
+      pos: 8.5,47.5
+      parent: 2
+    - type: Fixtures
+      fixtures: {}
+  - uid: 26879
+    components:
+    - type: Transform
+      pos: -0.5,24.5
+      parent: 2
+    - type: Fixtures
+      fixtures: {}
+  - uid: 36405
+    components:
+    - type: Transform
+      pos: -15.5,18.5
+      parent: 2
+    - type: Fixtures
+      fixtures: {}
+  - uid: 36939
+    components:
+    - type: Transform
+      pos: -15.5,51.5
+      parent: 2
+    - type: Fixtures
+      fixtures: {}
+  - uid: 41279
+    components:
+    - type: Transform
+      rot: 3.141592653589793 rad
+      pos: -1.5,79.5
+      parent: 2
+    - type: Fixtures
+      fixtures: {}
+  - uid: 41280
+    components:
+    - type: Transform
+      rot: 3.141592653589793 rad
+      pos: 4.5,79.5
+      parent: 2
+    - type: Fixtures
+      fixtures: {}
+  - uid: 41546
+    components:
+    - type: Transform
+      rot: 3.141592653589793 rad
+      pos: 6.5,63.5
+      parent: 2
+    - type: Fixtures
+      fixtures: {}
+  - uid: 41600
+    components:
+    - type: Transform
+      pos: -1.5,-11.5
+      parent: 2
+    - type: Fixtures
+      fixtures: {}
+  - uid: 41601
+    components:
+    - type: Transform
+      pos: -46.5,10.5
+      parent: 2
+    - type: Fixtures
+      fixtures: {}
+- proto: StatusDisplayShuttle
+  entities:
+  - uid: 4255
+    components:
+    - type: Transform
+      pos: -3.5,-30.5
+      parent: 2
+    - type: Fixtures
+      fixtures: {}
+  - uid: 34759
+    components:
+    - type: Transform
+      pos: 6.5,-30.5
+      parent: 2
+    - type: Fixtures
+      fixtures: {}
+  - uid: 39735
+    components:
+    - type: Transform
+      pos: -4.5,-57.5
+      parent: 2
+    - type: Fixtures
+      fixtures: {}
+  - uid: 39742
+    components:
+    - type: Transform
+      pos: -4.5,-64.5
+      parent: 2
+    - type: Fixtures
+      fixtures: {}
+  - uid: 39743
+    components:
+    - type: Transform
+      pos: 7.5,-57.5
+      parent: 2
+    - type: Fixtures
+      fixtures: {}
+  - uid: 39744
+    components:
+    - type: Transform
+      pos: 7.5,-64.5
       parent: 2
     - type: Fixtures
       fixtures: {}
